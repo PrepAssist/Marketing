@@ -114,7 +114,7 @@ export default function TermsOfService() {
                 <section>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">9. Governing Law</h2>
                   <p className="mb-4">The laws of the jurisdiction in which the Company is headquartered, excluding its conflicts of law rules, shall govern this Terms and Your use of the Service. Your use of the Application may also be subject to other local, state, national, or international laws.</p>
-                  <p>If You have any concern or dispute about the Service, You agree to first try to resolve the dispute informally by contacting the Company via our official support channels.</p>
+                  <p>If You have any concern or dispute about the Service, You agree to first try to resolve the dispute informally by contacting the Company via our official support email at <a href="mailto:info@prepassist.in" className="text-emerald-600 font-bold hover:underline">info@prepassist.in</a>.</p>
                 </section>
               </div>
             )}

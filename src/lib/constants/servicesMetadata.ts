@@ -5,6 +5,191 @@ export interface ServiceMetadata {
 }
 
 export const servicesMetadata: Record<string, ServiceMetadata> = {
+  'telegram-pdf-organiser-upsc': {
+    metaTitle: "Organise UPSC PDFs from Any Source | Tag, Search, Revise",
+    metaDescription: "Upload the UPSC PDFs you have gathered from any source and PrepAssist tags them by syllabus topic, so the pile becomes something you can actually search.",
+    publishedAt: '2026-10-30T18:20:00+05:30',
+  },
+  'merge-pdf-notes-upsc': {
+    metaTitle: "Combine UPSC PDF Notes | One Searchable Collection Online",
+    metaDescription: "Rather than merging files by hand, upload them all. PrepAssist searches across your whole UPSC collection at once, so separate PDFs behave like one set.",
+    publishedAt: '2026-10-30T18:15:00+05:30',
+  },
+  'upsc-telegram-pdf-to-notes': {
+    metaTitle: "Telegram UPSC PDFs to Notes | Upload and Convert Them All",
+    metaDescription: "Those PDFs sitting in your Telegram downloads can become real notes. Upload them and get structured, syllabus tagged material you can revise and test on.",
+    publishedAt: '2026-10-30T18:10:00+05:30',
+  },
+  'best-telegram-channel-upsc-notes': {
+    metaTitle: "UPSC Notes Organiser App | Make Any Source Work Much Harder",
+    metaDescription: "Whatever sources your UPSC PDFs come from, PrepAssist turns them into structured notes and quizzes, tagged to the syllabus and searchable in one place.",
+    publishedAt: '2026-10-30T18:05:00+05:30',
+  },
+  'upsc-telegram-pdf-notes': {
+    metaTitle: "UPSC PDF Notes from Telegram | Bring Them Into One Vault",
+    metaDescription: "Collected UPSC PDFs from Telegram groups? Upload them to PrepAssist so they are tagged, searchable and usable instead of buried in your chat history.",
+    publishedAt: '2026-10-30T18:00:00+05:30',
+  },
+  'upsc-telegram-pdf-to-notes': {
+    metaTitle: "Telegram UPSC PDFs to Notes | Upload and Convert Them All",
+    metaDescription: "Those PDFs sitting in your Telegram downloads can become real notes. Upload them and get structured, syllabus tagged material you can revise and test on.",
+    publishedAt: '2026-10-30T18:10:00+05:30',
+  },
+  'best-telegram-channel-upsc-notes': {
+    metaTitle: "UPSC Notes Organiser App | Make Any Source Work Much Harder",
+    metaDescription: "Whatever sources your UPSC PDFs come from, PrepAssist turns them into structured notes and quizzes, tagged to the syllabus and searchable in one place.",
+    publishedAt: '2026-10-30T18:05:00+05:30',
+  },
+  'upsc-telegram-pdf-notes': {
+    metaTitle: "UPSC PDF Notes from Telegram | Bring Them Into One Vault",
+    metaDescription: "Collected UPSC PDFs from Telegram groups? Upload them to PrepAssist so they are tagged, searchable and usable instead of buried in your chat history.",
+    publishedAt: '2026-10-30T18:00:00+05:30',
+  },
+  'upsc-ai-pdf-vault': {
+    metaTitle: "UPSC AI PDF Vault | Searchable Across Everything You Add",
+    metaDescription: "A vault that reads your UPSC PDFs. Retrieval across your whole collection, so a question finds the right passage wherever in your material it happens to sit.",
+    publishedAt: '2026-10-30T17:55:00+05:30',
+  },
+  'upload-pdf-upsc-notes-app': {
+    metaTitle: "Upload PDF to UPSC Notes App | From File to Revision Set",
+    metaDescription: "Upload a PDF and get structured UPSC notes back. The file is parsed, mapped to syllabus topics and stored in your vault, ready to revise or quiz yourself on.",
+    publishedAt: '2026-10-30T17:50:00+05:30',
+  },
+  'upsc-document-management-ai': {
+    metaTitle: "UPSC Document Management AI | Search Beyond the File Name",
+    metaDescription: "AI document management for UPSC aspirants. Your PDFs are read, not just stored, so you can search by what the text says rather than what you named the file.",
+    publishedAt: '2026-10-30T17:45:00+05:30',
+  },
+  'upsc-resource-hub-app': {
+    metaTitle: "UPSC Resource Hub App | Every Study File in a Single Vault",
+    metaDescription: "One hub for your UPSC preparation. Syllabus PDFs, notes and practice material in a single cloud vault, tagged by topic and searchable across the collection.",
+    publishedAt: '2026-10-30T17:40:00+05:30',
+  },
+  'pdf-notes-alert-app-upsc': {
+    metaTitle: "PDF Notes App for UPSC | Upload, Organise and Then Revise",
+    metaDescription: "Bring your UPSC PDFs into one app. Upload, organise by syllabus topic, search across everything and generate questions from the material you already hold.",
+    publishedAt: '2026-10-30T17:35:00+05:30',
+  },
+  'upsc-ai-pdf-vault': {
+    metaTitle: "UPSC AI PDF Vault | Searchable Across Everything You Add",
+    metaDescription: "A vault that reads your UPSC PDFs. Retrieval across your whole collection, so a question finds the right passage wherever in your material it happens to sit.",
+    publishedAt: '2026-10-30T17:55:00+05:30',
+  },
+  'upload-pdf-upsc-notes-app': {
+    metaTitle: "Upload PDF to UPSC Notes App | From File to Revision Set",
+    metaDescription: "Upload a PDF and get structured UPSC notes back. The file is parsed, mapped to syllabus topics and stored in your vault, ready to revise or quiz yourself on.",
+    publishedAt: '2026-10-30T17:50:00+05:30',
+  },
+  'upsc-document-management-ai': {
+    metaTitle: "UPSC Document Management AI | Search Beyond the File Name",
+    metaDescription: "AI document management for UPSC aspirants. Your PDFs are read, not just stored, so you can search by what the text says rather than what you named the file.",
+    publishedAt: '2026-10-30T17:45:00+05:30',
+  },
+  'upsc-resource-hub-app': {
+    metaTitle: "UPSC Resource Hub App | Every Study File in a Single Vault",
+    metaDescription: "One hub for your UPSC preparation. Syllabus PDFs, notes and practice material in a single cloud vault, tagged by topic and searchable across the collection.",
+    publishedAt: '2026-10-30T17:40:00+05:30',
+  },
+  'pdf-notes-alert-app-upsc': {
+    metaTitle: "PDF Notes App for UPSC | Upload, Organise and Then Revise",
+    metaDescription: "Bring your UPSC PDFs into one app. Upload, organise by syllabus topic, search across everything and generate questions from the material you already hold.",
+    publishedAt: '2026-10-30T17:35:00+05:30',
+  },
+  'upsc-pdf-organiser-app': {
+    metaTitle: "UPSC PDF Organiser App | Tag, Search and Actually Use It",
+    metaDescription: "An organiser for the hundreds of UPSC PDFs you have collected. Tagged by syllabus topic, searchable by content, and ready to turn into notes or quizzes.",
+    publishedAt: '2026-10-30T17:30:00+05:30',
+  },
+  'upsc-pdf-organiser-app': {
+    metaTitle: "UPSC PDF Organiser App | Tag, Search and Actually Use It",
+    metaDescription: "An organiser for the hundreds of UPSC PDFs you have collected. Tagged by syllabus topic, searchable by content, and ready to turn into notes or quizzes.",
+    publishedAt: '2026-10-30T17:30:00+05:30',
+  },
+  'upsc-study-pdf-cloud-storage': {
+    metaTitle: "UPSC Study PDF Cloud Storage | Your Own Vault, Anywhere",
+    metaDescription: "Store your UPSC study PDFs in a cloud vault built for the syllabus. Tagged by topic, searchable by content and available on every device you revise from.",
+    publishedAt: '2026-10-30T17:25:00+05:30',
+  },
+  'upsc-material-update-notification': {
+    metaTitle: "UPSC Material Organiser | See Everything You Have Added",
+    metaDescription: "Keep every piece of UPSC material in one organised vault. New uploads are tagged against the syllabus and listed, so nothing sits forgotten in a folder.",
+    publishedAt: '2026-10-30T17:20:00+05:30',
+  },
+  'upsc-pdf-to-smart-notes': {
+    metaTitle: "UPSC PDF to Smart Notes | Structured, Tagged, Searchable",
+    metaDescription: "Turn any UPSC PDF into structured notes mapped to the syllabus. Upload the file, get usable notes and practice questions instead of another unread download.",
+    publishedAt: '2026-10-30T17:15:00+05:30',
+  },
+  'upsc-notes-pdf-auto-sync': {
+    metaTitle: "UPSC Notes PDF Auto Sync | The Same Vault on Every Device",
+    metaDescription: "Auto sync keeps your UPSC PDFs and notes identical across phone, tablet and laptop. Upload once and the file is there wherever you open PrepAssist next.",
+    publishedAt: '2026-10-30T17:10:00+05:30',
+  },
+  'upsc-notes-pdf-auto-sync': {
+    metaTitle: "UPSC Notes PDF Auto Sync | The Same Vault on Every Device",
+    metaDescription: "Auto sync keeps your UPSC PDFs and notes identical across phone, tablet and laptop. Upload once and the file is there wherever you open PrepAssist next.",
+    publishedAt: '2026-10-30T17:10:00+05:30',
+  },
+  'new-pdf-upload-alert-upsc': {
+    metaTitle: "Upload New UPSC PDFs | Processed and Filed as You Add Them",
+    metaDescription: "Upload a new UPSC PDF and it is parsed, tagged and added to your vault, ready to search and turn into questions without any manual filing on your part.",
+    publishedAt: '2026-10-30T17:05:00+05:30',
+  },
+  'upsc-pdf-alert-notification': {
+    metaTitle: "UPSC PDF Notes Organiser | Know Exactly What You Uploaded",
+    metaDescription: "Stop losing track of what you have uploaded. Every UPSC PDF in your vault is listed, tagged by syllabus topic and searchable the moment it finishes processing.",
+    publishedAt: '2026-10-30T17:03:00+05:30',
+  },
+  'upsc-study-material-pdf': {
+    metaTitle: "UPSC Study Material PDF | Make Yours Actually Searchable",
+    metaDescription: "Your UPSC study material is only useful if you can find things in it. Upload your PDFs and search, revise and generate questions across the whole collection.",
+    publishedAt: '2026-10-30T17:00:00+05:30',
+  },
+  'upsc-pdf-notes-download': {
+    metaTitle: "UPSC PDF Notes | Turn Your Downloads Into Usable Revision",
+    metaDescription: "Already have folders of UPSC PDFs? Upload them to PrepAssist and get structured, searchable notes and quizzes out of material you have only skimmed so far.",
+    publishedAt: '2026-10-30T16:55:00+05:30',
+  },
+  'live-upsc-mains-notes-app': {
+    metaTitle: "Live UPSC Mains Notes App | One Vault, Every Device You Use",
+    metaDescription: "Your mains notes, live on every device you study from. Add on the laptop, revise on the phone, with everything synced to a single cloud vault automatically.",
+    publishedAt: '2026-10-30T16:50:00+05:30',
+  },
+  'live-upsc-mains-notes-app': {
+    metaTitle: "Live UPSC Mains Notes App | One Vault, Every Device You Use",
+    metaDescription: "Your mains notes, live on every device you study from. Add on the laptop, revise on the phone, with everything synced to a single cloud vault automatically.",
+    publishedAt: '2026-10-30T16:50:00+05:30',
+  },
+  'upsc-gs-notes-update-alert': {
+    metaTitle: "UPSC GS Notes Update | Keep Every Paper Current All Year",
+    metaDescription: "Keep your GS notes current without rewriting them. Add new material to the topic it belongs to and your revision set stays accurate through the whole cycle.",
+    publishedAt: '2026-10-30T16:45:00+05:30',
+  },
+  'mains-answer-writing-current-affairs': {
+    metaTitle: "Mains Answer Writing with Current Affairs | Real Examples",
+    metaDescription: "Current affairs only count if they reach your answers. Keep examples and data filed by GS topic, then have your written answers evaluated against the syllabus.",
+    publishedAt: '2026-10-30T16:40:00+05:30',
+  },
+  'upsc-current-affairs-integration-app': {
+    metaTitle: "UPSC Current Affairs Integration App | Into Your Own Notes",
+    metaDescription: "Feed the current affairs PDFs you already read into PrepAssist and have them filed against the syllabus topic they support, not left in a separate folder.",
+    publishedAt: '2026-10-30T16:35:00+05:30',
+  },
+  'real-time-upsc-notes-update': {
+    metaTitle: "Real Time UPSC Notes Update | Synced Across Your Devices",
+    metaDescription: "Edit a note on your laptop and it is there on your phone. PrepAssist syncs your UPSC notes to your vault in real time, so revision never waits for a device.",
+    publishedAt: '2026-10-30T16:30:00+05:30',
+  },
+  'real-time-upsc-notes-update': {
+    metaTitle: "Real Time UPSC Notes Update | Synced Across Your Devices",
+    metaDescription: "Edit a note on your laptop and it is there on your phone. PrepAssist syncs your UPSC notes to your vault in real time, so revision never waits for a device.",
+    publishedAt: '2026-10-30T16:30:00+05:30',
+  },
+  'upsc-notification-app-for-mains': {
+    metaTitle: "UPSC Notification App for Mains | Never Miss a Key Date",
+    metaDescription: "Track every UPSC mains notification, form window and date change in one place, with the official document and your own prep timeline side by side.",
+    publishedAt: '2026-10-30T16:25:00+05:30',
+  },
   'upsc-smart-alert-current-affairs': {
     metaTitle: "UPSC Smart Alert Current Affairs | Only What You Truly Need",
     metaDescription: "Smart alerts that fire only when a story affects your UPSC syllabus. No endless feed, just the developments that change what you need to know and write.",

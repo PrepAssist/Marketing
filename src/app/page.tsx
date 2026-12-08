@@ -1,7 +1,7 @@
 "use client";
 
 
-import { BrainCircuit, PenTool, Globe, ChevronRight, Target, Cloud, Database, Lock, Sparkles, Activity, ShieldCheck, Network, CheckCircle2, Menu, X } from "lucide-react";
+import { BrainCircuit, PenTool, Globe, ChevronRight, Target, Cloud, Database, Lock, Sparkles, Activity, ShieldCheck, Network, CheckCircle2, Menu, X, Mail, Building2 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
@@ -64,6 +64,7 @@ export default function Home() {
 
             {/* Mobile App Download Banner - Ultra Premium Revamp */}
             <div
+               id="platform"
                className="w-full max-w-5xl mx-auto -mt-10 mb-24 relative z-20 px-4 animate-mobile-enter"
                style={{ animationDelay: '0.4s' }}
             >
@@ -208,6 +209,83 @@ export default function Home() {
                </div>
             </section>
 
+            {/* Official Contact & Corporate Status Section */}
+            <section id="contact" className="w-full max-w-5xl mx-auto mt-28 mb-12 px-4 relative z-10">
+               <div className="relative rounded-[32px] bg-white border border-slate-200/90 p-8 md:p-14 shadow-xl shadow-slate-200/50 overflow-hidden">
+                  {/* Subtle Background Mesh Glows */}
+                  <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-50/80 rounded-full blur-[100px] pointer-events-none -mr-20 -mt-20"></div>
+                  <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-50/70 rounded-full blur-[100px] pointer-events-none -ml-20 -mb-20"></div>
+
+                  <div className="relative z-10 flex flex-col items-center text-center">
+                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-50 border border-indigo-200/70 text-xs font-bold text-indigo-700 uppercase tracking-widest mb-6 shadow-sm">
+                        <Mail className="w-3.5 h-3.5 text-indigo-600" /> Official Channels & Trust
+                     </div>
+
+                     <h2 className="text-3xl md:text-5xl font-black text-slate-900 tracking-tight mb-4">
+                        Get in touch with PrepAssist.
+                     </h2>
+                     <p className="text-slate-600 font-medium text-base md:text-lg max-w-2xl mx-auto mb-12 leading-relaxed">
+                        Have questions about our UPSC AI mentorship engine, enterprise access, or need platform assistance? Our team is available to support your preparation.
+                     </p>
+
+                     {/* Cards Grid */}
+                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full text-left">
+                        {/* Direct Contact Card */}
+                        <div className="group rounded-2xl bg-gradient-to-b from-slate-50 to-white border border-slate-200 p-8 hover:border-indigo-300 hover:shadow-lg hover:shadow-indigo-500/5 transition-all duration-300 flex flex-col justify-between">
+                           <div>
+                              <div className="w-12 h-12 rounded-2xl bg-indigo-100/70 border border-indigo-200/60 flex items-center justify-center text-indigo-600 mb-6 group-hover:scale-105 transition-transform">
+                                 <Mail className="w-6 h-6" />
+                              </div>
+                              <span className="text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full border border-indigo-100">
+                                 Official Inquiries
+                              </span>
+                              <h3 className="text-2xl font-bold text-slate-900 mt-4 mb-2">Direct Email Support</h3>
+                              <p className="text-slate-600 text-sm font-medium leading-relaxed mb-6">
+                                 For general inquiries, admissions, partnership requests, and student support, contact us directly at our official address.
+                              </p>
+                           </div>
+
+                           <div className="pt-5 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                              <a 
+                                 href="mailto:info@prepassist.in" 
+                                 className="inline-flex items-center gap-2 text-base font-black text-indigo-600 hover:text-indigo-700 transition-colors group-hover:underline underline-offset-4"
+                              >
+                                 info@prepassist.in
+                                 <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                              </a>
+                              <span className="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-full w-fit">
+                                 Replies within 24 hours
+                              </span>
+                           </div>
+                        </div>
+
+                        {/* Registration & Trust Card */}
+                        <div className="group rounded-2xl bg-gradient-to-b from-slate-50 to-white border border-slate-200 p-8 hover:border-emerald-300 hover:shadow-lg hover:shadow-emerald-500/5 transition-all duration-300 flex flex-col justify-between">
+                           <div>
+                              <div className="w-12 h-12 rounded-2xl bg-emerald-100/70 border border-emerald-200/60 flex items-center justify-center text-emerald-600 mb-6 group-hover:scale-105 transition-transform">
+                                 <Building2 className="w-6 h-6" />
+                              </div>
+                              <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-100">
+                                 Corporate Status
+                              </span>
+                              <h3 className="text-2xl font-bold text-slate-900 mt-4 mb-2">Company Registration</h3>
+                              <p className="text-slate-600 text-sm font-medium leading-relaxed mb-6">
+                                 PrepAssist was officially incorporated and registered in <strong className="text-slate-900 font-semibold">March 2026</strong>. Operating with strict standards of data privacy, user security, and ethical AI development.
+                              </p>
+                           </div>
+
+                           <div className="pt-5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-emerald-700">
+                              <span className="flex items-center gap-1.5">
+                                 <CheckCircle2 className="w-4 h-4 text-emerald-600" /> Registered in March 2026
+                              </span>
+                              <span className="text-slate-400 font-semibold">Active & Verified</span>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+
          </main>
 
          {/* Massive Conversion Footer */}
@@ -241,13 +319,91 @@ export default function Home() {
                </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-6 mt-32 flex flex-col md:flex-row items-center justify-between border-t border-slate-200 pt-8 text-sm font-semibold text-slate-500">
-               <p>© {currentYear} PrepAssist Cloud. All architecture reserved.</p>
-               <div className="flex flex-wrap items-center justify-center gap-6 mt-4 md:mt-0">
-                  <Link href="/privacy-policy" className="hover:text-slate-800 cursor-pointer transition-colors">Privacy Policy</Link>
-                  <Link href="/terms" className="hover:text-slate-800 cursor-pointer transition-colors">Terms & Conditions</Link>
-                  <Link href="/delete-account" className="hover:text-slate-800 cursor-pointer transition-colors">Delete Account</Link>
-                  <a href="https://dashboard.prepassist.in/admin/login" className="hover:text-indigo-600 transition-colors">Admin Gateway</a>
+            {/* Structured Multi-Column Footer */}
+            <div className="max-w-7xl mx-auto px-6 mt-28 pt-16 border-t border-slate-200/80 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 text-left relative z-10">
+               {/* Brand & Registration Info */}
+               <div className="space-y-4">
+                  <div className="flex items-center gap-3">
+                     <Image 
+                        src="/1024x1024.png" 
+                        alt="PrepAssist Logo" 
+                        width={44} 
+                        height={44} 
+                        className="rounded-2xl object-contain shadow-sm border border-slate-200/60"
+                        unoptimized 
+                     />
+                     <div>
+                        <span className="text-lg font-black tracking-tight text-slate-900 block leading-none">PrepAssist</span>
+                        <span className="text-[11px] font-bold tracking-wider uppercase text-indigo-600">Cloud AI Architecture</span>
+                     </div>
+                  </div>
+                  <p className="text-sm text-slate-600 font-medium leading-relaxed">
+                     The premier AI platform for UPSC Civil Services preparation. Autonomous evaluation, smart note synthesis, and adaptive Prelims quiz engine.
+                  </p>
+                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200/70 text-emerald-800 text-xs font-bold">
+                     <ShieldCheck className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                     <span>Registered in March 2026</span>
+                  </div>
+               </div>
+
+               {/* Platform Links */}
+               <div>
+                  <h4 className="text-xs font-black uppercase tracking-widest text-slate-400 mb-4">Platform</h4>
+                  <ul className="space-y-2.5 text-sm font-semibold text-slate-600">
+                     <li><a href="/#platform" className="hover:text-indigo-600 transition-colors">The Platform</a></li>
+                     <li><a href="/#features" className="hover:text-indigo-600 transition-colors">AI Capabilities</a></li>
+                     <li><Link href="/pricing" className="hover:text-indigo-600 transition-colors">Pricing & Billing</Link></li>
+                     <li><Link href="/services" className="hover:text-indigo-600 transition-colors">Specialized Services</Link></li>
+                     <li><Link href="/reels" className="hover:text-indigo-600 transition-colors">AI Micro-Lessons</Link></li>
+                  </ul>
+               </div>
+
+               {/* Trust & Legal */}
+               <div>
+                  <h4 className="text-xs font-black uppercase tracking-widest text-slate-400 mb-4">Trust & Legal</h4>
+                  <ul className="space-y-2.5 text-sm font-semibold text-slate-600">
+                     <li><Link href="/privacy-policy" className="hover:text-indigo-600 transition-colors">Privacy Policy</Link></li>
+                     <li><Link href="/terms" className="hover:text-indigo-600 transition-colors">Terms of Service</Link></li>
+                     <li><Link href="/delete-account" className="hover:text-indigo-600 transition-colors">Delete Account</Link></li>
+                     <li><Link href="/blog" className="hover:text-indigo-600 transition-colors">Preparation Guides</Link></li>
+                     <li><a href="https://dashboard.prepassist.in/admin/login" className="hover:text-indigo-600 transition-colors">Admin Gateway</a></li>
+                  </ul>
+               </div>
+
+               {/* Official Contact Column */}
+               <div>
+                  <h4 className="text-xs font-black uppercase tracking-widest text-slate-400 mb-4">Contact & Support</h4>
+                  <p className="text-sm text-slate-600 font-medium mb-3">
+                     Have questions, feedback, or enterprise inquiries? Connect with our team:
+                  </p>
+                  <a 
+                     href="mailto:info@prepassist.in" 
+                     className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-indigo-600 hover:text-indigo-700 hover:border-indigo-300 font-bold text-sm shadow-sm transition-all group"
+                  >
+                     <Mail className="w-4 h-4 text-indigo-500 group-hover:scale-110 transition-transform" />
+                     info@prepassist.in
+                  </a>
+                  <div className="mt-4 pt-3 border-t border-slate-200/60 text-xs font-medium text-slate-500 space-y-1">
+                     <p className="flex items-center gap-1.5">
+                        <Building2 className="w-3.5 h-3.5 text-slate-400" />
+                        <span>Company registered in March 2026</span>
+                     </p>
+                     <p className="text-slate-400">Response turnaround: &lt; 24 business hours</p>
+                  </div>
+               </div>
+            </div>
+
+            {/* Bottom Copyright & Verification Line */}
+            <div className="max-w-7xl mx-auto px-6 mt-16 flex flex-col md:flex-row items-center justify-between border-t border-slate-200 pt-8 text-xs md:text-sm font-semibold text-slate-500 gap-4">
+               <p>© {currentYear} PrepAssist Cloud. All architecture reserved. Company registered in March 2026.</p>
+               <div className="flex flex-wrap items-center justify-center gap-6">
+                  <a href="mailto:info@prepassist.in" className="hover:text-indigo-600 transition-colors flex items-center gap-1.5 font-bold text-slate-700">
+                     <Mail className="w-4 h-4 text-indigo-600" /> info@prepassist.in
+                  </a>
+                  <span className="text-slate-300 hidden sm:inline">|</span>
+                  <span className="text-emerald-700 font-bold flex items-center gap-1">
+                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" /> Registered: March 2026
+                  </span>
                </div>
             </div>
          </footer>

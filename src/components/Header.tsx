@@ -57,6 +57,7 @@ export default function Header() {
             <Link href="/pricing" className={navLinkClass("/pricing")}>Billing</Link>
             <Link href="/services" className={navLinkClass("/services")}>Services</Link>
             <Link href="/blog" className={navLinkClass("/blog")}>Blogs</Link>
+            <a href="/#contact" className={navLinkClass("/#contact")}>Contact</a>
           </div>
           
           <div className="flex items-center gap-3">
@@ -86,6 +87,7 @@ export default function Header() {
             <Link href="/pricing" onClick={() => setIsMobileMenuOpen(false)} className="border-b border-slate-100 pb-4">Billing Matrices</Link>
             <Link href="/services" onClick={() => setIsMobileMenuOpen(false)} className="border-b border-slate-100 pb-4">Services</Link>
             <Link href="/blog" onClick={() => setIsMobileMenuOpen(false)} className="border-b border-slate-100 pb-4">Blogs</Link>
+            <Link href="/#contact" onClick={() => setIsMobileMenuOpen(false)} className="border-b border-slate-100 pb-4">Contact</Link>
             <div className="flex flex-col gap-4 mt-6">
               <a href="https://dashboard.prepassist.in/login" onClick={(e) => { handleMobileRedirect(e, 'login'); setIsMobileMenuOpen(false); }} className="w-full py-4 text-center rounded-2xl bg-indigo-50 text-indigo-600 font-black">Sign In to Workspace</a>
               <a href="https://dashboard.prepassist.in/login?mode=register" onClick={(e) => { handleMobileRedirect(e, 'register'); setIsMobileMenuOpen(false); }} className="w-full py-4 text-center rounded-2xl bg-slate-900 text-white font-black flex items-center justify-center gap-2 shadow-lg">Register Account <ChevronRight className="w-5 h-5"/></a>

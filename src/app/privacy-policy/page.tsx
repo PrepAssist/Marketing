@@ -133,7 +133,7 @@ export default function PrivacyPolicy() {
                 
                 <section>
                   <h2 className="text-2xl font-bold text-slate-900 mb-4">10. Contact Us</h2>
-                  <p>If you have any questions about this Privacy Policy, You can contact us securely via the Support Widget within the PrepAssist Dashboard or by reaching out to our administrative team.</p>
+                  <p>If you have any questions about this Privacy Policy, You can contact us securely via the Support Widget within the PrepAssist Dashboard or by emailing our team directly at <a href="mailto:info@prepassist.in" className="text-indigo-600 font-bold hover:underline">info@prepassist.in</a>.</p>
                 </section>
               </div>
             )}
