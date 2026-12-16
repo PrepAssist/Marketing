@@ -5,6 +5,196 @@ export interface ServiceMetadata {
 }
 
 export const servicesMetadata: Record<string, ServiceMetadata> = {
+  'upsc-2027-preparation-app': {
+    metaTitle: "UPSC 2027 Preparation App with AI | PrepAssist",
+    metaDescription: "Start your UPSC 2027 preparation with an AI app. Make notes, practise quizzes, get Mains answers graded and track your syllabus on mobile.",
+    publishedAt: '2026-12-16T13:01:00+05:30',
+  },
+  'best-upsc-preparation-website': {
+    metaTitle: "Best UPSC Preparation Website Powered by AI",
+    metaDescription: "Find the best UPSC preparation website for self-study. Build notes, practise Prelims MCQs, get Mains answers evaluated and track your progress.",
+    publishedAt: '2026-12-16T13:00:00+05:30',
+  },
+  'best-upsc-preparation-website': {
+    metaTitle: "Best UPSC Preparation Website Powered by AI",
+    metaDescription: "Find the best UPSC preparation website for self-study. Build notes, practise Prelims MCQs, get Mains answers evaluated and track your progress.",
+    publishedAt: '2026-12-16T13:00:00+05:30',
+  },
+  'best-website-for-upsc-2027-preparation': {
+    metaTitle: "Best Website for UPSC 2027 Preparation | PrepAssist",
+    metaDescription: "Preparing for UPSC 2027? PrepAssist brings AI notes, Prelims quizzes, Mains answer evaluation and progress tracking together. Try it free.",
+    publishedAt: '2026-12-16T12:59:00+05:30',
+  },
+  'best-website-for-upsc-2027-preparation': {
+    metaTitle: "Best Website for UPSC 2027 Preparation | PrepAssist",
+    metaDescription: "Preparing for UPSC 2027? PrepAssist brings AI notes, Prelims quizzes, Mains answer evaluation and progress tracking together. Try it free.",
+    publishedAt: '2026-12-16T12:59:00+05:30',
+  },
+  'daily-current-affairs-ai-tool': {
+    metaTitle: "Daily Current Affairs AI Tool for UPSC | PrepAssist",
+    metaDescription: "A daily current affairs AI tool for UPSC that turns the news into short notes, syllabus-linked summaries and practice quizzes every day.",
+    publishedAt: '2026-12-16T12:58:00+05:30',
+  },
+  'upsc-news-analysis-with-syllabus-mapping': {
+    metaTitle: "UPSC News Analysis with Syllabus Mapping | PrepAssist",
+    metaDescription: "See exactly why each story matters. UPSC news analysis with syllabus mapping links daily news to GS topics so you revise only what counts.",
+    publishedAt: '2026-12-16T12:56:00+05:30',
+  },
+  'upsc-daily-news-analysis-app': {
+    metaTitle: "UPSC Daily News Analysis App | PrepAssist",
+    metaDescription: "Stay on top of current affairs with a UPSC daily news analysis app. Get summaries, syllabus links and quizzes on iOS and Android.",
+    publishedAt: '2026-12-16T12:55:00+05:30',
+  },
+  'indian-express-analysis-for-upsc': {
+    metaTitle: "Indian Express Analysis for UPSC Daily | PrepAssist",
+    metaDescription: "Read Indian Express analysis for UPSC in minutes. Key stories and editorials explained, linked to the syllabus and turned into practice questions.",
+    publishedAt: '2026-12-16T12:54:00+05:30',
+  },
+  'ai-current-affairs-analysis-for-upsc': {
+    metaTitle: "AI Current Affairs Analysis for UPSC | PrepAssist",
+    metaDescription: "AI current affairs analysis for UPSC that summarises daily news, maps it to the syllabus and creates Prelims and Mains practice questions.",
+    publishedAt: '2026-12-16T12:52:00+05:30',
+  },
+  'ai-news-analysis-for-upsc': {
+    metaTitle: "AI News Analysis for UPSC Aspirants | PrepAssist",
+    metaDescription: "Use AI news analysis for UPSC to cut daily reading time. Get key points, syllabus links and practice questions from every important story.",
+    publishedAt: '2026-12-16T12:50:00+05:30',
+  },
+  'best-newspaper-reading-app-for-upsc': {
+    metaTitle: "Best Newspaper Reading App for UPSC | PrepAssist",
+    metaDescription: "Read the news the UPSC way. A newspaper reading app that summarises daily articles, links them to the syllabus and turns them into quick notes.",
+    publishedAt: '2026-12-16T12:49:00+05:30',
+  },
+  'upsc-preparation-automation-tool': {
+    metaTitle: "UPSC Preparation Automation Tool | PrepAssist",
+    metaDescription: "Save hours with a UPSC preparation automation tool. Auto-generate notes and quizzes from PDFs, get answers graded and track progress in one place.",
+    publishedAt: '2026-12-16T12:47:00+05:30',
+  },
+  'ai-study-management-tool-for-upsc': {
+    metaTitle: "AI Study Management Tool for UPSC | PrepAssist",
+    metaDescription: "Manage notes, quizzes, answer practice and progress with one AI study management tool for UPSC. Everything synced across your devices.",
+    publishedAt: '2026-12-16T12:46:00+05:30',
+  },
+  'upsc-study-planner-ai': {
+    metaTitle: "UPSC Study Planner AI for Daily Targets | PrepAssist",
+    metaDescription: "Plan smarter with a UPSC study planner AI. Set daily targets, track syllabus coverage and get suggestions on what to study and revise next.",
+    publishedAt: '2026-12-16T12:45:00+05:30',
+  },
+  'ai-tutor-for-upsc-preparation': {
+    metaTitle: "AI Tutor for UPSC Preparation, Available 24/7",
+    metaDescription: "Learn with an AI tutor for UPSC preparation that answers from your own study material, evaluates Mains answers and shows where to improve.",
+    publishedAt: '2026-12-16T12:44:00+05:30',
+  },
+  'ai-assistant-for-upsc-preparation': {
+    metaTitle: "AI Assistant for UPSC Preparation | PrepAssist",
+    metaDescription: "Your AI assistant for UPSC preparation. Ask questions from your own syllabus and notes, get instant answers, quizzes and Mains answer feedback.",
+    publishedAt: '2026-12-16T12:42:00+05:30',
+  },
+  'best-ai-app-for-upsc-aspirants': {
+    metaTitle: "Best AI App for UPSC Aspirants on iOS & Android",
+    metaDescription: "Study smarter with the best AI app for UPSC aspirants. Sync notes, practise quizzes, get Mains answers evaluated and track your syllabus on the go.",
+    publishedAt: '2026-12-16T12:41:00+05:30',
+  },
+  'ai-tools-for-upsc-preparation': {
+    metaTitle: "AI Tools for UPSC Preparation in One App | PrepAssist",
+    metaDescription: "Get AI tools for UPSC preparation in one place: smart notes, PDF-to-quiz, Mains answer evaluation and syllabus tracking, on web and mobile.",
+    publishedAt: '2026-12-16T11:35:00+05:30',
+  },
+  'upsc-smart-study-tracker': {
+    metaTitle: "UPSC Smart Study Tracker Powered by AI | PrepAssist",
+    metaDescription: "A UPSC smart study tracker that adapts to how you study. Track topics, quiz accuracy and milestones, then get AI tips on where to focus.",
+    publishedAt: '2026-12-15T17:55:00+05:30',
+  },
+  'ai-learning-dashboard-upsc': {
+    metaTitle: "AI Learning Dashboard for UPSC Aspirants | PrepAssist",
+    metaDescription: "One AI learning dashboard for UPSC: notes, quizzes, Mains answer evaluation and progress tracking together, synced across your devices.",
+    publishedAt: '2026-12-15T17:53:00+05:30',
+  },
+  'upsc-subject-visualization-tool': {
+    metaTitle: "UPSC Subject Visualization Tool | PrepAssist",
+    metaDescription: "Use a UPSC subject visualization tool to see how topics connect. Build mind maps and visual summaries from your own notes with AI.",
+    publishedAt: '2026-12-15T17:52:00+05:30',
+  },
+  'upsc-dashboard-study-planner': {
+    metaTitle: "UPSC Dashboard Study Planner with AI | PrepAssist",
+    metaDescription: "Plan your UPSC study from one dashboard. Set daily targets, track syllabus progress and get AI suggestions on what to revise next.",
+    publishedAt: '2026-12-15T17:51:00+05:30',
+  },
+  'visual-notes-upsc-preparation': {
+    metaTitle: "Visual Notes for UPSC Preparation | PrepAssist",
+    metaDescription: "Make visual notes for UPSC preparation with AI. Convert long PDFs into mind maps, flowcharts and summaries that are easier to remember.",
+    publishedAt: '2026-12-15T17:50:00+05:30',
+  },
+  'upsc-performance-analytics': {
+    metaTitle: "UPSC Performance Analytics with AI Insights | PrepAssist",
+    metaDescription: "Get UPSC performance analytics that go beyond scores. Track quiz accuracy, Mains answer feedback and progress trends to improve faster.",
+    publishedAt: '2026-12-15T17:48:00+05:30',
+  },
+  'upsc-subject-progress-tracker': {
+    metaTitle: "UPSC Subject Progress Tracker for GS Papers | PrepAssist",
+    metaDescription: "Track UPSC progress subject by subject, from Polity to Economy. See what you have covered, what is left and where to revise next.",
+    publishedAt: '2026-12-15T17:47:00+05:30',
+  },
+  'upsc-syllabus-tracker-app': {
+    metaTitle: "UPSC Syllabus Tracker App for Prelims & Mains",
+    metaDescription: "Track every UPSC syllabus topic with the PrepAssist app. Mark completed topics, spot weak areas and stay on schedule on iOS and Android.",
+    publishedAt: '2026-12-15T17:46:00+05:30',
+  },
+  'upsc-progress-dashboard': {
+    metaTitle: "UPSC Progress Dashboard for Smarter Prep | PrepAssist",
+    metaDescription: "See your UPSC prep at a glance. The PrepAssist progress dashboard tracks milestones, syllabus coverage and practice performance in one view.",
+    publishedAt: '2026-12-15T17:45:00+05:30',
+  },
+  'upsc-preparation-tracker': {
+    metaTitle: "UPSC Preparation Tracker to Monitor Progress | PrepAssist",
+    metaDescription: "Track your UPSC preparation with PrepAssist. Monitor syllabus coverage, milestones and quiz scores in one progress hub, on web and mobile.",
+    publishedAt: '2026-12-15T17:44:00+05:30',
+  },
+  'upsc-all-pdf-in-one-place': {
+    metaTitle: "UPSC All PDF in One Place: Your AI Study Vault",
+    metaDescription: "Keep every UPSC PDF in one place. Store NCERTs, notes and current affairs PDFs in a cloud vault, then ask questions and revise with AI.",
+    publishedAt: '2026-12-15T17:42:00+05:30',
+  },
+  'smart-pdf-merger-upsc': {
+    metaTitle: "Smart PDF Merger for UPSC Preparation | PrepAssist",
+    metaDescription: "A smart PDF merger for UPSC that organises notes by subject, removes duplicate content and turns merged PDFs into quizzes for quick revision.",
+    publishedAt: '2026-12-15T17:41:00+05:30',
+  },
+  'upsc-notes-sync-telegram': {
+    metaTitle: "UPSC Notes Sync with Telegram | PrepAssist",
+    metaDescription: "Sync UPSC notes from Telegram to your PrepAssist vault. Access every PDF and AI-generated note across devices, whenever you revise.",
+    publishedAt: '2026-12-15T17:40:00+05:30',
+  },
+  'upsc-pdf-merger-app': {
+    metaTitle: "UPSC PDF Merger App: All Notes in One Place | PrepAssist",
+    metaDescription: "The UPSC PDF merger app that does more than merge. Combine study PDFs, create AI notes and quizzes, and sync it all on iOS and Android.",
+    publishedAt: '2026-12-15T17:39:00+05:30',
+  },
+  'telegram-to-notes-ai-upsc': {
+    metaTitle: "Telegram to Notes AI for UPSC Aspirants | PrepAssist",
+    metaDescription: "Use Telegram to notes AI built for UPSC. Turn channel PDFs into structured notes and Prelims-style quizzes with PrepAssist.",
+    publishedAt: '2026-12-15T17:37:00+05:30',
+  },
+  'combine-upsc-pdfs-into-notes': {
+    metaTitle: "Combine UPSC PDFs into Notes with AI | PrepAssist",
+    metaDescription: "Combine UPSC PDFs into concise notes in minutes. PrepAssist merges your study material, cuts repetition and builds revision-ready notes.",
+    publishedAt: '2026-12-15T17:36:00+05:30',
+  },
+  'upsc-telegram-notes-integration': {
+    metaTitle: "UPSC Telegram Notes Integration | PrepAssist",
+    metaDescription: "Connect your UPSC Telegram notes to PrepAssist. Bring channel PDFs into one AI-powered vault, then generate notes and practice quizzes from them.",
+    publishedAt: '2026-12-15T17:34:00+05:30',
+  },
+  'auto-import-telegram-pdf-upsc': {
+    metaTitle: "Auto Import Telegram PDF for UPSC Notes | PrepAssist",
+    metaDescription: "Auto import Telegram PDFs for UPSC into one vault. PrepAssist sorts your files, pulls out key points and syncs notes across all your devices.",
+    publishedAt: '2026-12-15T17:27:00+05:30',
+  },
+  'upsc-notes-from-telegram-channel': {
+    metaTitle: "UPSC Notes from Telegram Channel, Organised by AI",
+    metaDescription: "Turn scattered UPSC notes from Telegram channels into clean, searchable notes. Upload the PDFs to PrepAssist and let AI organise them by subject.",
+    publishedAt: '2026-12-15T17:25:00+05:30',
+  },
   'telegram-pdf-organiser-upsc': {
     metaTitle: "Organise UPSC PDFs from Any Source | Tag, Search, Revise",
     metaDescription: "Upload the UPSC PDFs you have gathered from any source and PrepAssist tags them by syllabus topic, so the pile becomes something you can actually search.",
